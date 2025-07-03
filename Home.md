@@ -31,4 +31,4 @@ git clone https://github.com/tarunsaisrinivas/react-cursor
 ```
 ---
 ## 🛠 Maintainers
-[Tarun Sai Srinivas](https://github.com/tarunsaisrinivas)
+[Tarun Sai Srinivas](https://tarunsaisrinivas.site)
